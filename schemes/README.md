@@ -30,4 +30,5 @@
 | `/marker` | vision_node → drive_node, map_node | 정지 표지판의 위치 |
 | `/car_pose` | drive_node → map_node, llm_node | 차의 위치, 방향, 달린 거리 |
 | `/go_to` | map_node, llm_node → drive_node | 목적지를 정하고 출발 |
-| `/run`, `/emergency_stop` | llm_node → drive_node | 출발, 긴급 정지 |
+| `/run` | llm_node, vision_node → drive_node | 출발, 정지 |
+| `/emergency_stop` | llm_node → drive_node | 긴급 정지 |
