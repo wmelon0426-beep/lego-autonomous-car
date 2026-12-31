@@ -32,6 +32,10 @@
 
 ![노드 구성도](schemes/nodes.png)
 
+![ROS2 rqt 그래프](schemes/rqt_graph.png)
+
+*프로그램을 실행한 상태에서 rqt_graph로 캡처했습니다. 동그라미는 노드, 네모는 토픽, 화살표는 데이터가 가는 방향입니다.*
+
 | AI 어시스턴트 화면 | 도착했을 때의 대화 |
 | --- | --- |
 | <img src="photos/assistant.png" width="300" alt="AI 어시스턴트 화면"> | <img src="photos/arrive.png" width="380" alt="집에 도착했다는 대화"> |
