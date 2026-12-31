@@ -1,0 +1,17 @@
+# 자동으로 생기는 파일
+__pycache__/
+*.pyc
+build/
+install/
+log/
+*.egg-info/
+
+# 내 기기에서만 쓰는 파일
+.vscode/
+.DS_Store
+.env
+camera.json
+
+# 용량이 큰 학습 결과
+*.pt
+runs/
